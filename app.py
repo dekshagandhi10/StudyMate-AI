@@ -226,7 +226,8 @@ def generate_summary(text, style="Exam-ready notes"):
 
     try:
         response = client.chat.completions.create(
-            model="step-5-preview:free",
+            model="nemotron-sea-lion-v4.8-120b-a12b:free"
+ 
             messages=[
                 {
                     "role": "system",
